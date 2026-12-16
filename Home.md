@@ -1,3 +1,5 @@
+**Виконали:** Бригада 7, ІТУ-23-2
+
 ## Опис системи
 Вебзастосунок для обліку рибальських уловів та водойм, реалізований на базі **Node.js**, **Express 5**, **SQLite** та **Knex**.
 
@@ -15,3 +17,10 @@
 - `POST /api/catches` — додавання нового запису улову
 - `DELETE /api/catches/:id` — видалення одного запису улову за його ID
 - `DELETE /api/catches` — очищення всієї таблиці уловів
+
+## Запуск проєкту та міграцій
+```bash
+npm install
+npx knex migrate:latest
+npx knex seed:run
+npm run dev
